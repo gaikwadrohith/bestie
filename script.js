@@ -22,68 +22,68 @@ musicToggle.addEventListener("click", () => {
   isPlaying = !isPlaying;
 });
 
-// const scenes = {
-//   initial: {
-//     gif: "public/gif/1.gif",
-//     heading: "Nuvvu na friend ga untava? 💖",
-//     sub: "~ yes na… Avunu ROHIT ki bestie ga untanu 🥂",
-//   },
-
-//   yes: {
-//     gif: "public/gif/5.gif",
-//     heading: "Nak telsu SWATHI 🫶",
-//     sub: "nuvvu na best friend laga ellapaudu untav ani🤝🔪",
-//   },
-
-//   no: [
-//     {
-//       gif: "public/gif/2.gif",
-//       heading: "Areyy antha easy ga noo antav enti? 🤨",
-//       sub: "Okasari nakosam aalochinchu 🫠",
-//     },
-//     {
-//       gif: "public/gif/3.gif",
-//       heading: "Edho random ga desice avvaku SWATHI 😌",
-//       sub: "nak telsu nuvvu na bestie ga ustav ani 👀",
-//     },
-//     {
-//       gif: "public/gif/4.gif",
-//       heading: "SWATHI inka chalu..! 😤",
-//       sub: "Nuvvu na bestie ani nak telsu 💙",
-//     },
-//   ],
-// };
 const scenes = {
   initial: {
     gif: "public/gif/1.gif",
-    heading: "Tu mazi FRIEND bannar na? 🥺💖",
-    sub: "~ Ho na… ROHIT chi forever wali bestie ✨",
+    heading: "Nuvvu na friend ga untava? 💖",
+    sub: "~ yes na… Avunu ROHIT ki bestie ga untanu 🥂",
   },
 
   yes: {
     gif: "public/gif/5.gif",
-    heading: "Mala aadhi pasun mahiti hota 🫶",
-    sub: "Tu mazi FRIEND aahes… aani nehmi Priyanka 🤝🔪",
+    heading: "Nak telsu SWATHI 🫶",
+    sub: "nuvvu na best friend laga ellapaudu untav ani🤝🔪",
   },
 
   no: [
     {
       gif: "public/gif/2.gif",
-      heading: "Thamb zara… नीट v4 kar 🤨",
-      sub: "Itkya easily 'nahi' bolaycha nst 🫠",
+      heading: "Areyy antha easy ga noo antav enti? 🤨",
+      sub: "Okasari nakosam aalochinchu 🫠",
     },
     {
       gif: "public/gif/3.gif",
-      heading: "Parat ekda v4 kar na 😌",
-      sub: "Asa random decision gheun nahi chalat, Priyanka 👀",
+      heading: "Edho random ga desice avvaku SWATHI 😌",
+      sub: "nak telsu nuvvu na bestie ga ustav ani 👀",
     },
     {
       gif: "public/gif/4.gif",
-      heading: "Priya Aata bas… bhav khaun zala na😤",
-      sub: "Mala mahiti ahe, tu mazi FRIEND bannar aahes 💙",
+      heading: "SWATHI inka chalu..! 😤",
+      sub: "Nuvvu na bestie ani nak telsu 💙",
     },
   ],
 };
+// const scenes = {
+//   initial: {
+//     gif: "public/gif/1.gif",
+//     heading: "Tu mazi FRIEND bannar na? 🥺💖",
+//     sub: "~ Ho na… ROHIT chi forever wali bestie ✨",
+//   },
+
+//   yes: {
+//     gif: "public/gif/5.gif",
+//     heading: "Mala aadhi pasun mahiti hota 🫶",
+//     sub: "Tu mazi FRIEND aahes… aani nehmi Priyanka 🤝🔪",
+//   },
+
+//   no: [
+//     {
+//       gif: "public/gif/2.gif",
+//       heading: "Thamb zara… नीट v4 kar 🤨",
+//       sub: "Itkya easily 'nahi' bolaycha nst 🫠",
+//     },
+//     {
+//       gif: "public/gif/3.gif",
+//       heading: "Parat ekda v4 kar na 😌",
+//       sub: "Asa random decision gheun nahi chalat, Priyanka 👀",
+//     },
+//     {
+//       gif: "public/gif/4.gif",
+//       heading: "Priya Aata bas… bhav khaun zala na😤",
+//       sub: "Mala mahiti ahe, tu mazi FRIEND bannar aahes 💙",
+//     },
+//   ],
+// };
 
 function applyScene(scene) {
   myGif.innerHTML = `<img src="${scene.gif}">`;
